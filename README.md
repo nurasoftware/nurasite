@@ -72,7 +72,7 @@ Contact us at [NuraSoftware contact](https://nurasoftware.com/contact)
 
 ## License
 
-NuraSite is open-sourced software licensed under the [GPL-3.0 license](https://opensource.org/license/gpl-3-0).
+NuraSite is open-sourced software licensed under the [AGPL-3.0 license](https://opensource.org/license/agpl-v3).
 
 NuraWeb is powered by [Nura Software](https://nurasoftware.com)
 
